@@ -3,7 +3,7 @@
 
 package:
   name: r-precommit
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b1be36cea51026c249c108cfaaee0cc838e67a1d1b91422abee40f6c72de0566
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
